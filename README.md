@@ -6,88 +6,140 @@
 </p>
 
 <p align="center">
-  <strong>AI / ML · LLM · Algorithms · Computer Vision · Research</strong><br />
-  I turn frontier ideas into clear experiments, useful code, and reliable intelligent systems.<br />
-  将前沿想法变成清晰的实验、可复用的代码与可靠的智能系统
+  <strong>Build with language. Think in algorithms. Perceive with vision.</strong><br />
+  以语言连接知识，以算法解决问题，以视觉理解世界。
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/last-commit/jrwu-lab/jrwu-lab?style=flat-square&label=Profile%20updated&color=7cf4c8&labelColor=111b2b" alt="Profile updated" />
-  <img src="https://img.shields.io/github/languages/top/jrwu-lab/PPoll?style=flat-square&label=PPoll&color=b9a4ff&labelColor=111b2b" alt="PPoll primary language" />
-  <img src="https://img.shields.io/badge/README-Bilingual-81b7ff?style=flat-square&labelColor=111b2b" alt="Bilingual README" />
+  <a href="https://jrwu-lab.github.io/jrwu-lab/"><strong>Enter the Interactive Lab ↗ · 进入交互研究空间</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/jrwu-lab/PPoll">PPoll / Public Code</a>
 </p>
-
-## 01 / Focus · 研究主线
 
 <p align="center">
   <picture>
-    <source media="(max-width: 767px)" srcset="assets/focus-mobile.svg" />
-    <img src="assets/focus.svg" alt="Three focus areas: LLMs and RAG, algorithms, and computer vision" width="100%" />
+    <source media="(max-width: 767px)" srcset="assets/workbench-mobile.svg" />
+    <img src="assets/workbench.svg" alt="Animated workbench: retrieve context, reason carefully, evaluate what matters." width="100%" />
   </picture>
 </p>
-
-I am building a balanced research stack across **large language models and retrieval**, **algorithmic learning**, and **computer vision**. The common thread is simple: understand the method, test it carefully, and make the result useful.
-
-我正在构建一套由**大模型与检索增强**、**算法学习**、**计算机视觉**组成的研究主线。共同目标很明确：理解方法、认真验证，并让结果真正有用。
-
-## 02 / Selected research · 代表研究
-
-<p align="center">
-  <a href="https://github.com/jrwu-lab/PPoll">
-    <picture>
-      <source media="(max-width: 767px)" srcset="assets/ppoll-mobile.svg" />
-      <img src="assets/ppoll.svg" alt="PPoll: precision pollination perception benchmark with detection, segmentation, and localization tasks" width="100%" />
-    </picture>
-  </a>
-</p>
-
-### [PPoll](https://github.com/jrwu-lab/PPoll)
-
-**A Hierarchically Annotated Multi-Crop Benchmark for Precision Pollination Perception**
-
-A public benchmark for operation-oriented agricultural vision. PPoll connects **flower instance detection**, **visible stigma instance segmentation**, and **pollination-point localization** through hierarchical instance IDs, with Standard and Challenging protocols, sample data, baseline scripts, and qualitative examples.
-
-面向精准授粉感知的公开基准，覆盖**花朵实例检测**、**可见柱头实例分割**与**授粉点定位**。项目以层级实例 ID 连接三项任务，并提供 Standard / Challenging 协议、样例数据、基线脚本与可视化结果。
-
-> **ICDM 2026 · published** — indexing expected Jan 2027; paper link will be added when available.
-
-## 03 / LLM + RAG · 学习路线
 
 <p align="center">
   <picture>
-    <source media="(max-width: 767px)" srcset="assets/learning-mobile.svg" />
-    <img src="assets/learning.svg" alt="LLM and RAG roadmap: chunk, embed, retrieve, augment, generate" width="100%" />
+    <source media="(max-width: 767px)" srcset="assets/dossier-mobile.svg" />
+    <img src="assets/dossier.svg" alt="Two research works: one published and one in preparation; three focus areas; four consecutive years of first-class scholarships." width="100%" />
   </picture>
 </p>
 
-Currently exploring **Large Language Models**, **RAG**, **embeddings**, and **vector search** — from document chunks and semantic representations to evidence-grounded generation and evaluation.
+## 01 / Selected builds · 工程项目
 
-正在学习**大语言模型**、**RAG**、**向量嵌入**与**向量检索**，从文档切分、语义表征一路推进到证据增强生成与效果评测。
+### History RAG · 历史领域知识问答助手
 
-## 04 / Toolkit · 技术工具箱
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/rag-system-mobile.svg" />
+    <img src="assets/rag-system.svg" alt="History RAG architecture: semantic chunking, embedding, cosine retrieval, Cross-Encoder reranking, and prompt-based generation." width="100%" />
+  </picture>
+</p>
+
+**Independent developer · 独立开发**
+
+A domain-specific question-answering assistant that connects historical documents with language models through retrieval and evidence-aware prompts. I collected and cleaned source documents, applied semantic chunking, indexed text embeddings in a vector database, retrieved by cosine similarity, reranked with a **Cross-Encoder**, and fused the selected context into generation prompts.
+
+围绕历史领域问答，完成**文献清洗、语义分块、向量建库、余弦召回、Cross-Encoder 重排与 Prompt 融合生成**，用检索到的史料为回答提供上下文依据。
+
+### Housing Intelligence · 房价预测与租赁推荐
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/fusion-system-mobile.svg" />
+    <img src="assets/fusion-system.svg" alt="Housing pipeline: feature engineering, LightGBM-CNN fusion, baseline comparison, Bayesian tuning, user profiling and weighted recommendation." width="100%" />
+  </picture>
+</p>
+
+**Independent developer · 独立开发**
+
+A **LightGBM–CNN** model for housing-price prediction across Beijing, Shanghai, Guangzhou, and Shenzhen, paired with profile-based rental matching. The work spans heterogeneous-data cleaning, geographic and property-feature engineering, LightGBM / MLP / CNN baselines, Bayesian hyperparameter tuning, model fusion, and weighted recommendation.
+
+面向北上广深房源数据，构建**特征工程 → LightGBM 表征 → CNN 非线性学习**的预测路径，并结合用户画像与加权评分完成租赁推荐。
+
+[Explore the architectures in the interactive lab ↗ · 查看交互架构](https://jrwu-lab.github.io/jrwu-lab/#builds)
+
+## 02 / Research ledger · 研究进展
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/research-ledger-mobile.svg" />
+    <img src="assets/research-ledger.svg" alt="PPoll: ICDM 2026, second author. Geometry-guided cascaded perception: manuscript in preparation, co-first author." width="100%" />
+  </picture>
+</p>
+
+| Work · 研究 | Role · 身份 | Status · 状态 |
+| --- | --- | --- |
+| **[PPoll: A Hierarchically Annotated Multi-Crop Benchmark for Robotized Precise Pollination](https://github.com/jrwu-lab/PPoll)** | Second author · 第二作者 | **ICDM 2026 · Published** |
+| **A Geometry-Guided Cascaded Pollination Perception Model** | Co-first author · 共同第一作者 | **Manuscript in preparation · 准备投稿** |
+
+<details>
+<summary><strong>Research notes · 研究内容与论文状态</strong></summary>
+
+**PPoll** links flower bounding boxes, stigma polygon masks, and verified pollination points. It includes **Standard / Challenging** evaluation protocols and task-specific strict metrics including **EIoU, AbsDist, and StriPCK**, with representative baselines such as YOLO and RT-DETR. The public code repository is linked above; the paper link will be added when indexing becomes available (expected January 2027).
+
+**Geometry-guided cascaded perception** connects high-recall flower detection, box-conditioned stigma segmentation with mask-based candidate rejection, and morphology-adaptive point generation without a separately trained keypoint head. The manuscript extends evaluation to **PPoll-v2**, visual degradation, and species-disjoint transfer. Target journal: *Computers and Electronics in Agriculture*.
+
+PPoll 为已发表工作；几何引导级联感知模型目前正在准备投稿。论文链接及新工作的代码会在可以公开时补充。
+
+</details>
+
+## 03 / Capabilities · 技术与方法
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/capabilities-mobile.svg" />
+    <img src="assets/capabilities.svg" alt="Capability map across Python and C/C++, RAG, LightGBM, CNN, PyTorch, Transformers, computer vision, annotation, training, and evaluation." width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <img src="assets/stack-python.svg" alt="Python" width="30%" />
   <img src="assets/stack-pytorch.svg" alt="PyTorch" width="30%" />
-  <img src="assets/stack-huggingface.svg" alt="Hugging Face Transformers" width="30%" />
-  <br />
+  <img src="assets/stack-huggingface.svg" alt="Transformers" width="30%" /><br />
   <img src="assets/stack-numpy.svg" alt="NumPy" width="30%" />
   <img src="assets/stack-opencv.svg" alt="OpenCV" width="30%" />
   <img src="assets/stack-ultralytics.svg" alt="Ultralytics" width="30%" />
 </p>
 
-`Python` · `PyTorch` · `Transformers` · `NumPy` · `OpenCV` · `Ultralytics` · `Algorithms` · `LLM` · `RAG`
+`Python` · `C / C++` · `PyTorch` · `Transformers` · `LightGBM` · `CNN` · `LLM` · `RAG` · `Embeddings` · `Vector Search` · `Cross-Encoder` · `AnyLabeling` · `VS Code` · `Codex`
 
-## 05 / Working principles · 做事方式
+## 04 / Milestones · 持续积累
 
-| 01 · Read deeply | 02 · Build small | 03 · Measure honestly |
-| --- | --- | --- |
-| Read the method before chasing the result.<br />先理解方法，再追逐结果。 | Make a runnable experiment before making a grand claim.<br />先做出可运行实验，再谈宏大结论。 | Keep the protocol, baseline, and failure case visible.<br />保留协议、基线与失败样例。 |
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/milestones-mobile.svg" />
+    <img src="assets/milestones.svg" alt="Milestones: provincial competition awards, provincial innovation project, postgraduate recommendation, outstanding graduate, and four years of first-class scholarships." width="100%" />
+  </picture>
+</p>
+
+<details>
+<summary><strong>Selected recognitions · 竞赛与荣誉</strong></summary>
+
+- **2025** — Lanqiao Cup, provincial second prize · 蓝桥杯程序设计大赛省级二等奖
+- **2024** — College Mathematics Competition, provincial second prize · 大学生数学竞赛省级二等奖
+- **2024** — Provincial innovation and entrepreneurship project approval · 大学生创新创业项目省级立项
+- **2026** — Outstanding graduate · 优秀毕业生
+- **2025** — Postgraduate recommendation eligibility · 获得推免资格
+- **Four consecutive years** — University first-class scholarship · 连续四年校级一等奖学金
+
+</details>
+
+## 05 / Beyond the lab · 研究之外
+
+Basketball 🏀 · Table tennis 🏓 · Stay curious, keep building.
+
+> 人一能之，己百之；人十能之，己千之。
+>
+> Read deeply. Build carefully. Keep the experiment reproducible.
 
 <p align="center">
   <img src="assets/closing.svg" alt="Stay curious. Build with intent." width="100%" />
 </p>
 
-<p align="center">
-  <sub>Built as a living research profile · 持续更新中的研究主页</sub>
-</p>
+<p align="center"><sub>Original animated artwork · 中英双语 · Responsive layouts · <a href="https://jrwu-lab.github.io/jrwu-lab/">JsonW Interactive Lab ↗</a></sub></p>

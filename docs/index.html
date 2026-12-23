@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1019">
+<meta name="description" content="JsonW's interactive research lab: LLMs and RAG, algorithms, computer vision, selected projects and research.">
+<title>JsonW — Language. Algorithms. Vision.</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content · 跳到正文</a>
+<div class="ambient" aria-hidden="true"></div>
+<header class="header wrap">
+  <a class="brand" href="#" aria-label="JsonW home"><span class="monogram">JW</span><span>JsonW<small>PERSONAL LAB / 个人研究空间</small></span></a>
+  <nav aria-label="Main navigation">
+    <a href="#builds">Builds <span>项目</span></a>
+    <a href="#research">Research <span>研究</span></a>
+    <a href="#signals">Signals <span>积累</span></a>
+  </nav>
+  <button class="motion-button" id="motion-toggle" type="button" aria-pressed="true"><span class="status-dot"></span><span id="motion-label">Motion on</span></button>
+</header>
+<main id="main">
+<section class="hero wrap">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="status-dot"></span>RESEARCH × ENGINEERING</p>
+    <h1>Learn the method.<br><span>Build the evidence.</span></h1>
+    <p class="hero-lede">Language. Algorithms. Vision.</p>
+    <p class="cn">以语言连接知识，以算法解决问题，以视觉理解世界。</p>
+    <p class="intro">I'm JsonW. I build retrieval-augmented language systems, explore learning algorithms, and study fine-grained visual perception.</p>
+    <div class="hero-actions"><a class="button primary" href="#builds">Explore the work <span>↘</span></a><a class="button text-button" href="https://github.com/jrwu-lab" target="_blank" rel="noreferrer">GitHub profile ↗</a></div>
+    <div class="hero-stats"><div><strong>02</strong><span>Research works<small>1 published · 1 in preparation</small></span></div><div><strong>03</strong><span>Focus areas<small>LLMs · Algorithms · Vision</small></span></div><div><strong>04</strong><span>Scholarship years<small>连续四年校级一等奖学金</small></span></div></div>
+  </div>
+  <div class="orbital-panel">
+    <div class="panel-index"><span>01 / RESEARCH FIELD</span><span class="cross">+</span></div>
+    <canvas id="field" role="img" aria-label="Animated research field connecting language models, algorithms and computer vision"></canvas>
+    <div class="topic-tabs" aria-label="Research field focus">
+      <button type="button" data-topic="0" aria-pressed="true">LLMs + RAG</button><button type="button" data-topic="1" aria-pressed="false">Algorithms</button><button type="button" data-topic="2" aria-pressed="false">Vision</button>
+    </div>
+    <p class="field-caption" id="field-caption">From historical documents to evidence-grounded answers.<span>从历史文献到有据可循的回答。</span></p>
+    <div class="field-foot"><span>MOVE POINTER TO EXPLORE</span><span>EN / 中文</span></div>
+  </div>
+</section>
+<div class="ticker-band" aria-hidden="true"><div>RETRIEVE CONTEXT <b>✳</b> LEARN REPRESENTATIONS <b>✳</b> EVALUATE CAREFULLY <b>✳</b> BUILD USEFUL CODE <b>✳</b> RETRIEVE CONTEXT <b>✳</b> LEARN REPRESENTATIONS <b>✳</b> EVALUATE CAREFULLY <b>✳</b> BUILD USEFUL CODE <b>✳</b></div></div>
+<section class="section wrap" id="builds">
+  <div class="section-heading"><div><p class="eyebrow">01 / SELECTED BUILDS</p><h2>Ideas, made runnable.<span>把想法变成系统。</span></h2></div><p>Independent projects across retrieval, prediction, and recommendation.<br>检索、预测与推荐的工程实践。</p></div>
+  <article class="build-card rag-card">
+    <div class="project-intro"><p class="project-kicker"><span class="tag mint">LLMs + RAG</span><span>INDEPENDENT DEVELOPER / 独立开发</span></p><h3>History RAG</h3><p class="cn">历史领域知识问答助手</p><p>Give language models a better starting point: relevant historical evidence. A complete path from document preparation to retrieval, reranking, and generation.</p><div class="mini-tags"><span>Semantic chunking</span><span>Vector search</span><span>Cross-Encoder</span></div></div>
+    <div class="pipeline-lab">
+      <div class="lab-bar"><span>PIPELINE EXPLORER / 点击探索架构</span><button class="small-button" id="pipeline-toggle" type="button" aria-pressed="true">Pause ⏸</button></div>
+      <div class="pipeline-steps" aria-label="RAG architecture stages">
+        <button type="button" class="step active" data-step="0" aria-pressed="true"><span>01</span>CHUNK<small>语义分块</small></button>
+        <button type="button" class="step" data-step="1" aria-pressed="false"><span>02</span>EMBED<small>向量表征</small></button>
+        <button type="button" class="step" data-step="2" aria-pressed="false"><span>03</span>RETRIEVE<small>余弦召回</small></button>
+        <button type="button" class="step" data-step="3" aria-pressed="false"><span>04</span>RERANK<small>交叉编码器</small></button>
+        <button type="button" class="step" data-step="4" aria-pressed="false"><span>05</span>GENERATE<small>证据融合</small></button>
+      </div>
+      <div class="flow-track" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="stage-inspector"><div class="stage-symbol" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div><div><span class="stage-count" id="stage-count">STAGE 01 / 05</span><h4 id="stage-title">Keep the context intact.</h4><p id="stage-description">Collect and clean historical documents, then split them into semantically coherent passages.</p><p class="cn" id="stage-cn">收集并清洗历史文献，以语义连贯的文本片段作为检索单元。</p></div></div>
+      <p class="lab-note">Architecture walkthrough · 项目架构演示</p>
+    </div>
+  </article>
+  <article class="build-card housing-card">
+    <div class="project-intro"><p class="project-kicker"><span class="tag violet">ALGORITHMS / ML</span><span>INDEPENDENT DEVELOPER / 独立开发</span></p><h3>Housing Intelligence</h3><p class="cn">房价预测与租赁推荐</p><p>Combine structured learning with nonlinear feature extraction. Connect the prediction model to user profiles and weighted rental matching.</p><div class="mini-tags"><span>Beijing · Shanghai · Guangzhou · Shenzhen</span><span>Bayesian tuning</span></div></div>
+    <div class="fusion-lab"><div class="lab-bar"><span>REPRESENTATION → PREDICTION</span><span class="live-label"><i></i>MODEL FUSION</span></div><div class="fusion-path"><div><span>01 / DATA</span><strong>Feature engineering</strong><small>清洗 · 地理位置 · 配套 · 房屋属性</small><div class="feature-matrix" aria-hidden="true"></div></div><b aria-hidden="true">→</b><div><span>02 / STRUCTURE</span><strong>LightGBM</strong><small>结构化特征学习</small><div class="tree" aria-hidden="true">⌘</div></div><b aria-hidden="true">→</b><div><span>03 / NONLINEAR</span><strong>CNN</strong><small>非线性特征提取</small><div class="layers" aria-hidden="true"><i></i><i></i><i></i></div></div></div><div class="prediction-output"><span>PRICE ESTIMATION / 房价预测</span><span>↓</span><span>USER PROFILE → WEIGHTED MATCHING / 用户画像与加权推荐</span></div><p class="lab-note">Baselines: LightGBM · MLP · CNN &nbsp; / &nbsp; 贝叶斯超参数优化</p></div>
+  </article>
+</section>
+<section class="section research-section" id="research"><div class="wrap">
+  <div class="section-heading"><div><p class="eyebrow">02 / RESEARCH LEDGER</p><h2>Ask better questions.<span>用研究推动下一步。</span></h2></div><p>Benchmarks, model architecture, and careful evaluation.<br>基准构建、模型设计与细致评测。</p></div>
+  <div class="research-grid">
+    <article class="paper-card"><div class="paper-top"><span class="tag blue">PUBLISHED / 已发表</span><span>ICDM 2026</span></div><div class="paper-glyph perception" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><em></em></div><p class="paper-role">SECOND AUTHOR / 第二作者</p><h3>PPoll: A Hierarchically Annotated Multi-Crop Benchmark for Robotized Precise Pollination</h3><p>Link flower boxes, stigma masks, and verified pollination points in a hierarchical benchmark. Evaluate under Standard and Challenging protocols.</p><p class="cn">花朵、柱头与授粉点的层级标注；面向作业需求的精细视觉感知基准。</p><div class="mini-tags"><span>EIoU</span><span>AbsDist</span><span>StriPCK</span><span>YOLO / RT-DETR</span></div><a class="paper-link" href="https://github.com/jrwu-lab/PPoll" target="_blank" rel="noreferrer">Explore public code ↗<small>Paper link to follow · 预计 2027 年 1 月检索后补充论文链接</small></a></article>
+    <article class="paper-card"><div class="paper-top"><span class="tag violet">IN PREPARATION / 准备投稿</span><span>MANUSCRIPT</span></div><div class="cascade-glyph" aria-hidden="true"><span>FLOWER</span><b>→</b><span>STIGMA</span><b>→</b><span>POINT</span></div><p class="paper-role">CO-FIRST AUTHOR / 共同第一作者</p><h3>A Geometry-Guided Cascaded Pollination Perception Model</h3><p>High-recall detection, box-conditioned segmentation with candidate rejection, and morphology-adaptive point generation.</p><p class="cn">以几何约束连接检测、分割与授粉点生成，探索精细作业感知中的级联模型设计。</p><div class="mini-tags"><span>PPoll-v2</span><span>Visual degradation</span><span>Species-disjoint transfer</span></div><details><summary>Read research notes · 查看研究说明</summary><p>The model generates points without a separately trained keypoint head. Evaluation includes updated benchmark data, motion-related visual degradation, and transfer across stigma morphologies.</p><p class="cn">目标期刊：Computers and Electronics in Agriculture；当前状态为准备投稿。</p></details></article>
+  </div>
+</div></section>
+<section class="section wrap" id="capabilities">
+  <div class="section-heading"><div><p class="eyebrow">03 / CAPABILITY MAP</p><h2>Methods meet tools.<span>技术服务于问题。</span></h2></div><p>Click a topic to explore the stack.<br>按研究方向查看相关工具与方法。</p></div>
+  <div class="skills-layout"><div class="filter-list" aria-label="Capability filters"><button type="button" data-filter="all" aria-pressed="true">All capabilities <span>全部</span></button><button type="button" data-filter="llm" aria-pressed="false">LLMs + RAG <span>大模型与检索</span></button><button type="button" data-filter="ml" aria-pressed="false">Algorithms / ML <span>算法与学习</span></button><button type="button" data-filter="cv" aria-pressed="false">Computer vision <span>视觉与感知</span></button><button type="button" data-filter="eng" aria-pressed="false">Research workflow <span>研究工作流</span></button></div><div><div class="skill-cloud" id="skill-cloud"></div><p class="capability-note">Data preparation → model design → training → evaluation → technical reporting.<br>覆盖数据、模型、实验评测与技术表达的完整实践路径。</p></div></div>
+</section>
+<section class="section wrap" id="signals">
+  <div class="section-heading"><div><p class="eyebrow">04 / SIGNALS OF PROGRESS</p><h2>Built over time.<span>每一步都有积累。</span></h2></div><p>Awards and milestones from the work along the way.<br>竞赛、研究与持续学习留下的轨迹。</p></div>
+  <div class="timeline-layout"><aside class="scholarship"><span class="eyebrow">CONSISTENCY / 持续投入</span><strong>04<span>years</span></strong><h3>First-class scholarship.</h3><p>连续四年校级一等奖学金</p><div class="year-marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div><p class="scholarship-note">Read deeply. Build carefully.<br>Keep the experiment reproducible.</p></aside><ol class="timeline"><li><span class="year">2026</span><div><h3>Outstanding graduate</h3><p>优秀毕业生</p></div></li><li><span class="year">2025</span><div><h3>Postgraduate recommendation eligibility</h3><p>获得推免资格</p></div></li><li><span class="year">2025</span><div><h3>Lanqiao Cup · Provincial second prize</h3><p>蓝桥杯程序设计大赛 · 省级二等奖</p></div></li><li><span class="year">2024</span><div><h3>Mathematics Competition · Provincial second prize</h3><p>大学生数学竞赛 · 省级二等奖</p></div></li><li><span class="year">2024</span><div><h3>Provincial innovation project approval</h3><p>大学生创新创业项目 · 省级立项</p></div></li></ol></div>
+</section>
+<footer class="footer wrap"><div><p class="eyebrow">BEYOND THE LAB / 研究之外</p><h2>Stay curious.<br><span>Build with intent.</span></h2><p>Basketball 🏀 &nbsp; Table tennis 🏓</p><blockquote>人一能之，己百之；人十能之，己千之。</blockquote></div><div class="footer-right"><a class="round-link" href="https://github.com/jrwu-lab" aria-label="Visit JsonW on GitHub">↗</a><p>JsonW / jrwu-lab<br><span>Language. Algorithms. Vision.</span></p></div><div class="footer-bottom"><span>JSONW PERSONAL LAB · ORIGINAL ARTWORK</span><a href="https://github.com/jrwu-lab/jrwu-lab">Profile source ↗</a><a href="#main">Back to top ↑</a></div></footer>
+</main>
+</body></html>
