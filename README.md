@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="JsonW — Language, Algorithms, Vision" width="100%" />
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/hero-mobile.svg" />
+    <img src="assets/profile-banner.svg" alt="JsonW — Language, Algorithms, Vision" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -17,7 +20,10 @@
 ## 01 / Focus · 研究主线
 
 <p align="center">
-  <img src="assets/focus.svg" alt="Three focus areas: LLMs and RAG, algorithms, and computer vision" width="100%" />
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/focus-mobile.svg" />
+    <img src="assets/focus.svg" alt="Three focus areas: LLMs and RAG, algorithms, and computer vision" width="100%" />
+  </picture>
 </p>
 
 I am building a balanced research stack across **large language models and retrieval**, **algorithmic learning**, and **computer vision**. The common thread is simple: understand the method, test it carefully, and make the result useful.
@@ -28,7 +34,10 @@ I am building a balanced research stack across **large language models and retri
 
 <p align="center">
   <a href="https://github.com/jrwu-lab/PPoll">
-    <img src="assets/ppoll.svg" alt="PPoll: precision pollination perception benchmark with detection, segmentation, and localization tasks" width="100%" />
+    <picture>
+      <source media="(max-width: 767px)" srcset="assets/ppoll-mobile.svg" />
+      <img src="assets/ppoll.svg" alt="PPoll: precision pollination perception benchmark with detection, segmentation, and localization tasks" width="100%" />
+    </picture>
   </a>
 </p>
 
@@ -45,7 +54,10 @@ A public benchmark for operation-oriented agricultural vision. PPoll connects **
 ## 03 / LLM + RAG · 学习路线
 
 <p align="center">
-  <img src="assets/learning.svg" alt="LLM and RAG roadmap: chunk, embed, retrieve, augment, generate" width="100%" />
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/learning-mobile.svg" />
+    <img src="assets/learning.svg" alt="LLM and RAG roadmap: chunk, embed, retrieve, augment, generate" width="100%" />
+  </picture>
 </p>
 
 Currently exploring **Large Language Models**, **RAG**, **embeddings**, and **vector search** — from document chunks and semantic representations to evidence-grounded generation and evaluation.
