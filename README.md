@@ -23,13 +23,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 767px)" srcset="assets/dossier-mobile.svg" />
-    <img src="assets/dossier.svg" alt="Two research works: one published and one in preparation; three focus areas; four consecutive years of first-class scholarships." width="100%" />
-  </picture>
-</p>
-
 ## 01 / Selected builds · 工程项目
 
 ### History RAG · 历史领域知识问答助手
@@ -109,6 +102,15 @@ PPoll 为已发表工作；几何引导级联感知模型目前正在准备投�
 
 `Python` · `C / C++` · `PyTorch` · `Transformers` · `LightGBM` · `CNN` · `LLM` · `RAG` · `Embeddings` · `Vector Search` · `Cross-Encoder` · `AnyLabeling` · `VS Code` · `Codex`
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/next-horizon-mobile.svg" />
+    <img src="assets/next-horizon.svg" alt="Next horizon: a learning roadmap in model fine-tuning, agents, RAG evaluation and inference deployment." width="100%" />
+  </picture>
+</p>
+
+**Next horizon · 进阶路线** — LoRA / QLoRA / SFT · Agent & Tool Calling · RAG Evaluation · FastAPI / Docker / vLLM。以上为持续学习与实践规划。
+
 ## 04 / Milestones · 持续积累
 
 <p align="center">
@@ -131,6 +133,8 @@ PPoll 为已发表工作；几何引导级联感知模型目前正在准备投�
 </details>
 
 ## 05 / Beyond the lab · 研究之外
+
+**WeChat / 微信：`a2962195435`** · [Interactive Lab / 交互主页](https://jrwu-lab.github.io/jrwu-lab/)
 
 Basketball 🏀 · Table tennis 🏓 · Stay curious, keep building.
 

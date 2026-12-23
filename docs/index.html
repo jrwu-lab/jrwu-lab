@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1019">
+<meta name="theme-color" content="#edf7f4">
 <meta name="description" content="JsonW's interactive research lab: LLMs and RAG, algorithms, computer vision, selected projects and research.">
-<title>JsonW — Language. Algorithms. Vision.</title>
+<title>JsonW — The Open Horizon</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="styles.css">
 <script defer src="app.js"></script>
@@ -13,6 +13,7 @@
 <body>
 <a class="skip" href="#main">Skip to content · 跳到正文</a>
 <div class="ambient" aria-hidden="true"></div>
+<svg class="landscape" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="ridge" x2="1" y2="1"><stop stop-color="#57a5a0"/><stop offset="1" stop-color="#327786"/></linearGradient></defs><circle cx="1275" cy="205" r="102" fill="#fff0ce"/><path d="M0 687 230 511 396 633 680 331 868 532 1086 279 1302 503 1472 375 1600 449V1000H0Z" fill="#bcc4dc"/><path d="m680 331-79 141 80-61 61 70Zm406-52-80 142 84-54 71 63Z" fill="#f5f3ff"/><path d="M0 801 274 653 500 766 792 548 1018 713 1272 530 1600 676V1000H0Z" fill="#8dbbb9"/><path d="M0 931Q280 702 625 867T1180 828Q1400 704 1600 801V1000H0Z" fill="url(#ridge)"/><path d="M919 1000C984 951 1210 981 1160 919S1130 854 1261 824" fill="none" stroke="#c4e6d3" stroke-width="17" opacity=".8"/></svg>
 <header class="header wrap">
   <a class="brand" href="#" aria-label="JsonW home"><span class="monogram">JW</span><span>JsonW<small>PERSONAL LAB / 个人研究空间</small></span></a>
   <nav aria-label="Main navigation">
@@ -22,16 +23,29 @@
   </nav>
   <button class="motion-button" id="motion-toggle" type="button" aria-pressed="true"><span class="status-dot"></span><span id="motion-label">Motion on</span></button>
 </header>
+<div class="page-shell">
+<aside class="profile-rail" aria-label="Profile and contact">
+  <div class="identity-card">
+    <div class="rail-sky" aria-hidden="true"><span class="rail-sun"></span><i></i><i></i><b>JW</b></div>
+    <div class="rail-body"><p class="rail-eyebrow">CURIOUS MIND. BUILDER AT HEART.</p><h2>JsonW<span>jrwu-lab</span></h2><p class="rail-intro">Connecting language,<br>learning & perception.<small>在语言、算法与视觉之间，<br>把想法做成能运行的系统。</small></p>
+      <div class="rail-focus"><span>LLMs + RAG</span><span>Algorithms</span><span>Computer Vision</span></div>
+      <div class="rail-contact"><span>LET’S CONNECT / 联系我</span><strong>WeChat / 微信</strong><button type="button" class="copy-contact" data-copy="a2962195435" aria-label="Copy WeChat ID a2962195435"><span>a2962195435</span><span aria-hidden="true">⧉</span></button><p id="copy-status" role="status" aria-live="polite">点击复制微信号</p><a href="https://github.com/jrwu-lab">GitHub ↗</a></div>
+      <div class="rail-section"><h3>Work in focus <span>作品索引</span></h3><a href="#builds"><span>History RAG</span><b>↗</b></a><a href="#research"><span>PPoll / ICDM 2026</span><b>↗</b></a><a href="#builds"><span>Housing Intelligence</span><b>↗</b></a></div>
+      <div class="rail-section"><h3>Next horizon <span>进阶路线</span></h3><p class="rail-learning">Fine-tuning · Agents<br> RAG evaluation · Serving</p><a class="learning-link" href="#horizon">查看学习与实践规划 <b>↘</b></a></div>
+    </div>
+  </div>
+  <p class="rail-motto">循着好奇心，走向更远处。<br><span>Keep an open horizon.</span></p>
+</aside>
+<div class="site-content">
 <main id="main">
 <section class="hero wrap">
   <div class="hero-copy">
-    <p class="eyebrow"><span class="status-dot"></span>RESEARCH × ENGINEERING</p>
-    <h1>Learn the method.<br><span>Build the evidence.</span></h1>
+    <p class="eyebrow"><span class="status-dot"></span>THE OPEN HORIZON / 山海之间</p>
+    <h1>Think deeply.<br><span>Build boldly.</span></h1>
     <p class="hero-lede">Language. Algorithms. Vision.</p>
     <p class="cn">以语言连接知识，以算法解决问题，以视觉理解世界。</p>
     <p class="intro">I'm JsonW. I build retrieval-augmented language systems, explore learning algorithms, and study fine-grained visual perception.</p>
     <div class="hero-actions"><a class="button primary" href="#builds">Explore the work <span>↘</span></a><a class="button text-button" href="https://github.com/jrwu-lab" target="_blank" rel="noreferrer">GitHub profile ↗</a></div>
-    <div class="hero-stats"><div><strong>02</strong><span>Research works<small>1 published · 1 in preparation</small></span></div><div><strong>03</strong><span>Focus areas<small>LLMs · Algorithms · Vision</small></span></div><div><strong>04</strong><span>Scholarship years<small>连续四年校级一等奖学金</small></span></div></div>
   </div>
   <div class="orbital-panel">
     <div class="panel-index"><span>01 / RESEARCH FIELD</span><span class="cross">+</span></div>
@@ -78,10 +92,21 @@
   <div class="section-heading"><div><p class="eyebrow">03 / CAPABILITY MAP</p><h2>Methods meet tools.<span>技术服务于问题。</span></h2></div><p>Click a topic to explore the stack.<br>按研究方向查看相关工具与方法。</p></div>
   <div class="skills-layout"><div class="filter-list" aria-label="Capability filters"><button type="button" data-filter="all" aria-pressed="true">All capabilities <span>全部</span></button><button type="button" data-filter="llm" aria-pressed="false">LLMs + RAG <span>大模型与检索</span></button><button type="button" data-filter="ml" aria-pressed="false">Algorithms / ML <span>算法与学习</span></button><button type="button" data-filter="cv" aria-pressed="false">Computer vision <span>视觉与感知</span></button><button type="button" data-filter="eng" aria-pressed="false">Research workflow <span>研究工作流</span></button></div><div><div class="skill-cloud" id="skill-cloud"></div><p class="capability-note">Data preparation → model design → training → evaluation → technical reporting.<br>覆盖数据、模型、实验评测与技术表达的完整实践路径。</p></div></div>
 </section>
+<section class="section wrap" id="horizon">
+  <div class="section-heading"><div><p class="eyebrow">NEXT HORIZON / 学习与实践规划</p><h2>The next frontier.<span>继续拓展系统的边界。</span></h2></div><p>Topics I am working toward through study and prototypes.<br>以下为进阶方向与实践规划。</p></div>
+  <div class="horizon-grid">
+    <article><span class="horizon-number">01 / ADAPT</span><h3>Model fine-tuning</h3><p>LoRA · QLoRA · SFT</p><small>数据构建、参数高效微调与效果对比。</small></article>
+    <article><span class="horizon-number">02 / ORCHESTRATE</span><h3>Agent systems</h3><p>Tool calling · Workflows</p><small>工具调用、任务拆解与执行过程评估。</small></article>
+    <article><span class="horizon-number">03 / VERIFY</span><h3>RAG evaluation</h3><p>Retrieval · Faithfulness</p><small>从召回质量到回答忠实度的系统评测。</small></article>
+    <article><span class="horizon-number">04 / DELIVER</span><h3>Inference & serving</h3><p>FastAPI · Docker · vLLM</p><small>将模型原型连接到 API、容器和推理服务。</small></article>
+  </div>
+</section>
 <section class="section wrap" id="signals">
   <div class="section-heading"><div><p class="eyebrow">04 / SIGNALS OF PROGRESS</p><h2>Built over time.<span>每一步都有积累。</span></h2></div><p>Awards and milestones from the work along the way.<br>竞赛、研究与持续学习留下的轨迹。</p></div>
   <div class="timeline-layout"><aside class="scholarship"><span class="eyebrow">CONSISTENCY / 持续投入</span><strong>04<span>years</span></strong><h3>First-class scholarship.</h3><p>连续四年校级一等奖学金</p><div class="year-marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div><p class="scholarship-note">Read deeply. Build carefully.<br>Keep the experiment reproducible.</p></aside><ol class="timeline"><li><span class="year">2026</span><div><h3>Outstanding graduate</h3><p>优秀毕业生</p></div></li><li><span class="year">2025</span><div><h3>Postgraduate recommendation eligibility</h3><p>获得推免资格</p></div></li><li><span class="year">2025</span><div><h3>Lanqiao Cup · Provincial second prize</h3><p>蓝桥杯程序设计大赛 · 省级二等奖</p></div></li><li><span class="year">2024</span><div><h3>Mathematics Competition · Provincial second prize</h3><p>大学生数学竞赛 · 省级二等奖</p></div></li><li><span class="year">2024</span><div><h3>Provincial innovation project approval</h3><p>大学生创新创业项目 · 省级立项</p></div></li></ol></div>
 </section>
-<footer class="footer wrap"><div><p class="eyebrow">BEYOND THE LAB / 研究之外</p><h2>Stay curious.<br><span>Build with intent.</span></h2><p>Basketball 🏀 &nbsp; Table tennis 🏓</p><blockquote>人一能之，己百之；人十能之，己千之。</blockquote></div><div class="footer-right"><a class="round-link" href="https://github.com/jrwu-lab" aria-label="Visit JsonW on GitHub">↗</a><p>JsonW / jrwu-lab<br><span>Language. Algorithms. Vision.</span></p></div><div class="footer-bottom"><span>JSONW PERSONAL LAB · ORIGINAL ARTWORK</span><a href="https://github.com/jrwu-lab/jrwu-lab">Profile source ↗</a><a href="#main">Back to top ↑</a></div></footer>
+<footer class="footer wrap"><div><p class="eyebrow">BEYOND THE LAB / 研究之外</p><h2>Stay curious.<br><span>Build with intent.</span></h2><p>Basketball 🏀 &nbsp; Table tennis 🏓</p><blockquote>人一能之，己百之；人十能之，己千之。</blockquote></div><div class="footer-right"><a class="round-link" href="https://github.com/jrwu-lab" aria-label="Visit JsonW on GitHub">↗</a><p>JsonW / jrwu-lab<br><span>Language. Algorithms. Vision.</span></p></div><div class="footer-bottom"><span>JSONW PERSONAL LAB · THE OPEN HORIZON</span><a href="https://github.com/jrwu-lab/jrwu-lab">Profile source ↗</a><a href="#main">Back to top ↑</a></div></footer>
 </main>
+</div>
+</div>
 </body></html>
