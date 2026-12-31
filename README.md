@@ -21,5 +21,7 @@ My research interests include data mining, model design, system platform develop
   <img src="assets/shibas.gif" width="348" alt="三只挥爪的柴犬 · Three waving Shibas" />
 </p>
 
-微信：a2962195435
-QQ邮箱：2962195435@qq.com
+<p align="center">
+  <img src="https://img.icons8.com/fluency/24/weixing.png" alt="WeChat" height="18"/> 微信：a2962195435<br>
+  <img src="https://img.icons8.com/fluency/24/email.png" alt="Email" height="18"/> QQ邮箱：2962195435@qq.com
+</p>
