@@ -6,7 +6,7 @@
   <a href="https://jrwu-lab.github.io/jrwu-lab/#contact"><img src="assets/wechat.svg" height="26" alt="WeChat · a2962195435" /></a>
 </p>
 
-My interests span **large language models**, **machine learning algorithms**, and **computer vision**. I co-authored [PPoll](https://github.com/jrwu-lab/PPoll) (ICDM 2026) and am exploring how to evaluate retrieval-augmented generation (RAG).
+My research interests include data mining, model design, system platform development and embodied intelligence.
 
 我关注数据挖掘、模型设计、系统平台开发，具身智能。
 
