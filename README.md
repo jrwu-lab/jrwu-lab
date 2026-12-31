@@ -8,6 +8,6 @@
 
 My interests span **large language models**, **machine learning algorithms**, and **computer vision**. I co-authored [PPoll](https://github.com/jrwu-lab/PPoll) (ICDM 2026) and am exploring how to evaluate retrieval-augmented generation (RAG).
 
-我关注大模型、机器学习算法与计算机视觉，是 PPoll 论文的第二作者。最近在学习 RAG 评测，尤其关注检索到的证据能否支持模型的回答。
+我关注数据挖掘、模型设计、系统平台开发，具身智能。
 
 `Python`  `C++`  `PyTorch`  `Transformers`  `OpenCV`
