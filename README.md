@@ -1,9 +1,9 @@
 <h2 align="center">Hi, I’m JsonW</h2>
 
 <p align="center">
-  <img src="assets/tech-llm.svg" alt="LLM · 大语言模型 · Large Language Models" height="36" />
-  <img src="assets/tech-rag.svg" alt="RAG · 检索增强生成 · Retrieval-Augmented Generation" height="36" />
-  <img src="assets/tech-vlm.svg" alt="VLM · 视觉语言模型 · Vision-Language Models" height="36" />
+  <img src="assets/tech-llm.svg" alt="LLM" height="26" />
+  <img src="assets/tech-rag.svg" alt="RAG" height="26" />
+  <img src="assets/tech-vlm.svg" alt="VLM" height="26" />
   <br />
   <img src="assets/tech-python.svg" alt="Python" height="26" />
   <img src="assets/tech-cpp.svg" alt="C++" height="26" />

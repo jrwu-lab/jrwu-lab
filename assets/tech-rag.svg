@@ -1,16 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="199" height="36" viewBox="0 0 199 36" role="img" aria-label="RAG · 检索增强生成">
-  <title>Retrieval-Augmented Generation · 检索增强生成</title>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="0.45">
-      <stop stop-color="#064647"/>
-      <stop offset="1" stop-color="#086661"/>
-    </linearGradient>
-  </defs>
-  <rect width="199" height="36" rx="5" fill="url(#bg)"/>
-  <g transform="translate(11 6)" stroke="#78ECDF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="M12 3H3v16h5M6 7h5M6 11h2"/><circle cx="15" cy="14" r="5"/><path d="m18.8 17.8 3.2 3.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="26" viewBox="0 0 74 26" role="img" aria-label="RAG">
+  <rect x=".5" y=".5" width="73" height="25" rx="6" fill="#E6F7F3" stroke="#BDE8DE"/>
+  <g transform="translate(10 5)" color="#087E70" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8 1.3 15 4.6 8 7.8 1 4.6Z" fill="currentColor" fill-opacity=".15"/>
+    <path d="M1 8l5.1 2.4M1 11.5 6.7 14"/>
+    <circle cx="11" cy="10.6" r="2.65"/><path d="m13 12.6 2.1 2.1"/>
   </g>
-  <text x="43" y="23.6" fill="white" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">RAG</text>
-  <path stroke="#fff" stroke-opacity=".35" d="M89 9v18"/>
-  <text x="144" y="23" text-anchor="middle" fill="#fff" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="13" font-weight="500">检索增强生成</text>
+  <text x="47" y="17.6" fill="#105D53" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing=".45">RAG</text>
 </svg>
